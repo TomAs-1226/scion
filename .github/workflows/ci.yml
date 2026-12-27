@@ -18,6 +18,9 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
+    permissions:
+      contents: read
+      actions: read   # `gh run list` and `gh run download` below
     outputs:
       skip: ${{ steps.release.outputs.skip }}
     steps:
@@ -92,8 +95,11 @@ jobs:
               && echo "using the Metal DLLs of heavy.yml run $run ($b)" && break
           done
           # the newest release that has its files (a release just made on GitHub's site has none until release.yml runs)
-          for tag in $(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --json tagName -q '.[].tagName' | head -3); do
-            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern '*windows-x64.zip' --dir /tmp/release 2>/dev/null && break
+          # a copy of the project without releases of its own takes the original's
+          for repo in "$GITHUB_REPOSITORY" inigo99/scion; do
+            for tag in $(gh release list --repo "$repo" --exclude-drafts --json tagName -q '.[].tagName' | head -3); do
+              gh release download "$tag" --repo "$repo" --pattern '*windows-x64.zip' --dir /tmp/release 2>/dev/null && break 2
+            done
           done
           if ls /tmp/release/*.zip >/dev/null 2>&1; then
             unzip -q /tmp/release/*.zip -d /tmp/release/x
