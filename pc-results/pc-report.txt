@@ -1,0 +1,6 @@
+﻿OK    Windows   Microsoft Windows 11 家庭中文版, build 26200, 64 位
+INFO  Memory    32 GB
+OK    Processor Intel(R) Core(TM) Ultra X7 358H, 16 cores, 16 threads
+OK    Graphics  Intel(R) Arc(TM) B390 GPU, id B080, driver 32.0.101.9175
+OK    Vulkan    loader 1.4.350.0
+OK    NPU       Intel(R) NPU, driver 32.0.100.4841

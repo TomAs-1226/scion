@@ -1,0 +1,5 @@
+Maccy              2.8.0    Keeps what you copy, to find it and paste it again
+Hex Fiend          2.18.1   Opens any file, however large, byte by byte
+KeepingYouAwake    1.6.8    A cup next to the clock: one click and the computer does not go to sleep
+
+scion get <name> brings one from its author and adds it to your apps.

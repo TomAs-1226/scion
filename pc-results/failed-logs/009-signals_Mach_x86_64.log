@@ -1,0 +1,19 @@
+﻿=== TEST FAILURE ===
+name:          signals + Mach x86_64
+reason:        unexpected exit code 1 (expected 0)
+exit_code:     1
+expected_exit: 0
+elapsed_s:     0
+command:       <USERPROFILE>\WorkBuddy\2026-12-28-07-22-54\scion\bin\scion.exe mach_signals_x86_64
+=== FULL OUTPUT ===
+SIGSEGV caught, signal=11
+  address=88
+vm_write RW (0 expected)=0
+vm_write RO (!=0 expected)=1
+vm_read valid (0)=0
+vm_read invalid (!=0)=1
+write to RO page -> signal 11
+thread_suspend stops the thread (1)=0
+thread_get_state pc!=0 (1)=1
+FAIL thread_suspend/get_state
+failures=1

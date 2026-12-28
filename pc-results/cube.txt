@@ -1,0 +1,26 @@
+﻿scion.exe : scion-metal: GPU Intel(R) Arc(TM) B390 GPU
+所在位置 行:672 字符: 115
++ ... ON_METAL_INFO = "1"; & "..\..\bin\scion.exe" cube_x86_64 2>&1 | Out-F ...
++                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (scion-metal: GP...rc(TM) B390 GPU 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  memory type 0: flags 0x1 heap 0 (18413 MB)
+  memory type 1: flags 0x1 heap 0 (18413 MB)
+  memory type 2: flags 0x7 heap 0 (18413 MB)
+  memory type 3: flags 0xf heap 0 (18413 MB)
+  Private -> 0, Shared -> 2
+step: device
+scion-metal: shader cache hit <USERPROFILE>\AppData\Local\scion\air2spv\c7c0f
+c680b0fda28.spv
+step: metallib
+step: pipeline
+step: buffers
+step: color texture
+step: depth texture
+step: encoded
+step: render done
+step: getBytes
+cube pixels: 7667 of 76800, color octants seen: 7, corner 26,26,38, center 0,248,253 (RGB)
+METAL CUBE OK

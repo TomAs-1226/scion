@@ -1,0 +1,32 @@
+﻿=== TEST FAILURE ===
+name:          AppKit x86_64
+reason:        expected output substring not found: APPKIT OK
+exit_code:     0
+expected_exit: 0
+elapsed_s:     2.1
+command:       <USERPROFILE>\WorkBuddy\2026-12-28-07-22-54\scion\bin\scion.exe appkit_x86_64
+=== FULL OUTPUT ===
+step: launched
+  ok: the initial view has keyboard focus
+  ok: contentView 400x300 (is 400x300)
+  ok: NSScreen 1440x900 scale 2
+  ok: GCD with ARC (queue, group, semaphore retained as objects)
+step: input
+  ok: keyDown A -> keyCode 0, "a"
+  ok: keyUp A
+  ok: the local monitor sees the keys and swallows the X
+  FAIL: mouseDown at (10,280) in the view (bottom-left origin)
+  ok: mouseUp to the same view
+  ok: scrollWheel one line
+step: menu
+  ok: Ctrl+K runs the menu's Cmd+K shortcut and validation blocks Cmd+J (hits=1)
+step: resize
+  ok: windowDidResize
+  ok: the view follows the window (480x360)
+  ok: MTKView draws with Metal in the window (49 frames)
+  ok: drawableSizeWillChange with the new size (960)
+  ok: CVDisplayLink (234 ticks)
+  ok: window visible
+step: close
+  ok: closing the window -> windowWillClose and the app ends
+APPKIT FAIL (1)

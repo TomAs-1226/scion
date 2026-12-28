@@ -1,0 +1,2 @@
+Maccy 2.8.0, from github.com/p0deje/Maccy (MIT)
+scion: Maccy: The download stopped half way. Check your connection and try again.

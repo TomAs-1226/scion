@@ -1,0 +1,8 @@
+﻿scion.exe : [shortcut] Win+Shift+C is taken by another program: Ctrl+Alt+Shift+C
+所在位置 行:672 字符: 604
++ ... TEST_GUI = "65"; $sw.Restart(); & ".\bin\scion.exe" $app 2>&1 | Out-F ...
++                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([shortcut] Win+...trl+Alt+Shift+C:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+APP OK: 1 visible windows ""; documents: 0; icons: 1 (535 pixels)

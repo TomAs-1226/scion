@@ -1,0 +1,1 @@
+﻿[('CPU', 'Intel(R) Core(TM) Ultra X7 358H'), ('GPU', 'Intel(R) Arc(TM) B390 GPU (iGPU)'), ('NPU', 'Intel(R) AI Boost')]

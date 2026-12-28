@@ -1,0 +1,10 @@
+Scion doctor
+
+[ok] Windows 10.0 (build 26200)
+[ok] Scion's libraries are next to scion (<USERPROFILE>\WorkBuddy\2026-12-28-07-22-54\scion\bin)
+[ok] Scion can write its data folder (<USERPROFILE>\AppData\Local\scion)
+[ok] GPU: Intel(R) Arc(TM) B390 GPU (Vulkan 1.4)
+[ok] Metal: scion-metal.dll
+[ok] Metal: scion-msl.dll
+
+Scion is ready. [--] lines only matter for what they say.
